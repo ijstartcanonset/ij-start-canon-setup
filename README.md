@@ -1,2 +1,4 @@
-# ij-start-canon-setup
-Set up your Canon printer easily using ij.start.canon. Follow simple steps to download drivers, install software, and complete your printer setup quickly.
+# Canon Printer Setup with ij.start.canon | Easy Guide
+Setting up a Canon printer is simple when you use the official website <a href="https://github.com/ijstartcanonset/ij-start-canon-setup/">ij.start.canon</a>. This platform helps users download the latest Canon printer drivers and software needed for proper printer functionality. To begin, open your web browser and go to ij.start.canon. Enter your Canon printer model in the search box and select it from the results.
+
+Next, click the Download button to get the correct driver for your operating system. After the download is complete, open the setup file and follow the on-screen instructions to install the driver. Once installation is finished, connect your printer via USB or Wi-Fi and complete the setup process. Your Canon printer will then be ready for use.
